@@ -1,20 +1,6 @@
 
 
-<!-- Top Announcement Bar -->
-@if(!empty($welcome_text) && count($welcome_text) > 0)
-    <div id="announcementCarousel" class="carousel slide top-announcement-bar" data-bs-ride="carousel" data-bs-interval="4000">
-        <div class="carousel-inner text-center">
-            @foreach($welcome_text as $index => $text)
-                <div class="carousel-item {{ $index == 0 ? 'active' : '' }}">
-                    <div class="d-flex justify-content-center align-items-center gap-2">
-                        <i class="fas fa-bolt" style="color:var(--color-brand);"></i>
-                        <span>{{ $text->content }}</span>
-                    </div>
-                </div>
-            @endforeach
-        </div>
-    </div>
-@endif
+
 
 <!-- Main Header -->
 <header class="site-header" id="siteHeader">
@@ -23,7 +9,7 @@
         <div class="row align-items-center">
             
             <!-- Left: Mobile Menu & Logo -->
-            <div class="col-5 col-lg-3 d-flex align-items-center gap-3 pe-0">
+            <div class="col-auto col-lg-3 d-flex align-items-center gap-2 pe-0">
                 <button class="btn-mobile-menu d-lg-none" type="button" data-bs-toggle="offcanvas" data-bs-target="#mobileMenuOffcanvas">
                     <i class="fas fa-bars"></i>
                 </button>
@@ -33,8 +19,8 @@
             </div>
 
             <!-- Center: Search Bar -->
-            <div class="col-12 col-lg-6 order-3 order-lg-2 mt-3 mt-lg-0">
-                <form action="{{ route('web.products.index') }}" class="search-wrapper">
+            <div class="col col-lg-6 order-2 mt-0 px-1 px-lg-3">
+                <form action="{{ route('web.products.index') }}" class="search-wrapper m-0">
                     <select name="category_id" class="form-select category-select d-none d-md-block">
                         <option value="" selected>All Categories</option>
                         @foreach(getCategories() as $category)
@@ -43,13 +29,13 @@
                             </option>
                         @endforeach
                     </select>
-                    <input type="text" class="form-control search-input" name="keyword" value="{{ request()->keyword }}" placeholder="Search helmets, parts, accessories...">
+                    <input type="text" class="form-control search-input" name="keyword" value="{{ request()->keyword }}" placeholder="Search...">
                     <button type="submit" class="search-btn"><i class="fas fa-search"></i></button>
                 </form>
             </div>
 
             <!-- Right: Account, Wishlist, Cart -->
-            <div class="col-7 col-lg-3 order-2 order-lg-3">
+            <div class="col-auto col-lg-3 order-3 ps-0 ps-lg-3">
                 <div class="header-icons-wrap">
                     
                     @if(auth('web')->check())

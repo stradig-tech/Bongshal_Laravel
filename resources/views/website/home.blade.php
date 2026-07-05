@@ -8,12 +8,12 @@
     <meta property="og:url" content="{{ url()->current() }}" />
     <meta property="og:title" content="Hajjshops | Home" />
     <meta property="og:site_name" content="Hajjshops.com" />
-    <meta property="og:description" content="{{ getSetting()->title ?? 'বাংলাদেশের বিশ্বস্ত অনলাইন শপ �?সারাদেশে ক্যা�?অন ডেলিভারি (৪৮ থেকে ৭২ ঘণ্টার মধ্য�?নিশ্চি�?ডেলিভারি)' }}" />
+    <meta property="og:description" content="{{ getSetting()->title ?? 'à¦¬à¦¾à¦‚à¦²à¦¾à¦¦à§‡à¦¶à§‡à¦° à¦¬à¦¿à¦¶à§�à¦¬à¦¸à§�à¦¤ à¦…à¦¨à¦²à¦¾à¦‡à¦¨ à¦¶à¦ª à¥?à¦¸à¦¾à¦°à¦¾à¦¦à§‡à¦¶à§‡ à¦•à§�à¦¯à¦¾à¦?à¦…à¦¨ à¦¡à§‡à¦²à¦¿à¦­à¦¾à¦°à¦¿ (à§ªà§® à¦¥à§‡à¦•à§‡ à§­à§¨ à¦˜à¦£à§�à¦Ÿà¦¾à¦° à¦®à¦§à§�à¦¯à§?à¦¨à¦¿à¦¶à§�à¦šà¦¿à¦?à¦¡à§‡à¦²à¦¿à¦­à¦¾à¦°à¦¿)' }}" />
     <meta property="og:type" content="website" />
     <meta property="og:image" content="{{ asset('logo.png') }}" />
     <meta name="author" content="Rashiqul Rony">
-    <meta name="description" content="{{ getSetting()->title ?? 'বাংলাদেশের বিশ্বস্ত অনলাইন শপ �?সারাদেশে ক্যা�?অন ডেলিভারি (৪৮ থেকে ৭২ ঘণ্টার মধ্য�?নিশ্চি�?ডেলিভারি)' }}">
-    <meta name="keywords" content="Hajj, Shops, HajjShop.Com, বাংলাদেশের বিশ্বস্ত অনলাইন শপ, সারাদেশে ক্যা�?অন ডেলিভারি (৪৮ থেকে ৭২ ঘণ্টার মধ্য�?নিশ্চি�?ডেলিভারি), সঠিক মূল্�? নিরাপদ পেমেন্�? ডেলিভারী, ২৪/�?কাস্টমার কেয়া�? হজ্জ সামগ্রী">
+    <meta name="description" content="{{ getSetting()->title ?? 'à¦¬à¦¾à¦‚à¦²à¦¾à¦¦à§‡à¦¶à§‡à¦° à¦¬à¦¿à¦¶à§�à¦¬à¦¸à§�à¦¤ à¦…à¦¨à¦²à¦¾à¦‡à¦¨ à¦¶à¦ª à¥?à¦¸à¦¾à¦°à¦¾à¦¦à§‡à¦¶à§‡ à¦•à§�à¦¯à¦¾à¦?à¦…à¦¨ à¦¡à§‡à¦²à¦¿à¦­à¦¾à¦°à¦¿ (à§ªà§® à¦¥à§‡à¦•à§‡ à§­à§¨ à¦˜à¦£à§�à¦Ÿà¦¾à¦° à¦®à¦§à§�à¦¯à§?à¦¨à¦¿à¦¶à§�à¦šà¦¿à¦?à¦¡à§‡à¦²à¦¿à¦­à¦¾à¦°à¦¿)' }}">
+    <meta name="keywords" content="Hajj, Shops, HajjShop.Com, à¦¬à¦¾à¦‚à¦²à¦¾à¦¦à§‡à¦¶à§‡à¦° à¦¬à¦¿à¦¶à§�à¦¬à¦¸à§�à¦¤ à¦…à¦¨à¦²à¦¾à¦‡à¦¨ à¦¶à¦ª, à¦¸à¦¾à¦°à¦¾à¦¦à§‡à¦¶à§‡ à¦•à§�à¦¯à¦¾à¦?à¦…à¦¨ à¦¡à§‡à¦²à¦¿à¦­à¦¾à¦°à¦¿ (à§ªà§® à¦¥à§‡à¦•à§‡ à§­à§¨ à¦˜à¦£à§�à¦Ÿà¦¾à¦° à¦®à¦§à§�à¦¯à§?à¦¨à¦¿à¦¶à§�à¦šà¦¿à¦?à¦¡à§‡à¦²à¦¿à¦­à¦¾à¦°à¦¿), à¦¸à¦ à¦¿à¦• à¦®à§‚à¦²à§�à¦? à¦¨à¦¿à¦°à¦¾à¦ªà¦¦ à¦ªà§‡à¦®à§‡à¦¨à§�à¦? à¦¡à§‡à¦²à¦¿à¦­à¦¾à¦°à§€, à§¨à§ª/à§?à¦•à¦¾à¦¸à§�à¦Ÿà¦®à¦¾à¦° à¦•à§‡à§Ÿà¦¾à¦? à¦¹à¦œà§�à¦œ à¦¸à¦¾à¦®à¦—à§�à¦°à§€">
 @endsection
 
 @section('_css')
@@ -174,16 +174,16 @@
             <a href="{{ $slider->link ?? 'categories' }}">
                 <div data-background-image="{{ asset('storage/sliders/' . $slider->image) }}" 
                      class="item" 
-                     style="cursor: pointer; position: relative;">
-                    <div class="overlay" style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; background: linear-gradient(90deg, rgba(255,255,255,0.8) 0%, rgba(255,255,255,0.2) 50%, rgba(255,255,255,0) 100%); z-index: 1;"></div>
+                     style="cursor: pointer; position: relative; background-image: url('{{ asset('storage/sliders/' . $slider->image) }}'); background-size: cover; background-position: center;">
+                    <div class="overlay" style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; background: linear-gradient(90deg, rgba(0,0,0,0.85) 0%, rgba(0,0,0,0.4) 60%, rgba(0,0,0,0) 100%); z-index: 1;"></div>
                     <div class="container" style="position: relative; z-index: 2;">
                         <div class="row">
                             <div class="col-md-7 col-lg-6">
                                 <div class="home-slider-container py-5">
                                     <div class="home-slider-desc">
                                         <div class="home-slider-title mb-4">
-                                            <h1 class="display-3 fw-bold mb-3" style="color: #2d3436; line-height: 1.1;">{{ $slider->title }}</h1>
-                                            <p class="lead mb-4" style="color: #636e72; font-size: 1.25rem;">{{ $slider->sub_title }}</p>
+                                            <h1 class="display-3 fw-bold mb-3" style="color: #ffffff; line-height: 1.1;">{{ $slider->title }}</h1>
+                                            <p class="lead mb-4" style="color: #e2e8f0; font-size: 1.25rem;">{{ $slider->sub_title }}</p>
                                             <div class="glass-card d-inline-block px-4 py-2 mb-4">
                                                 <span class="text-uppercase fw-bold small text-primary tracking-wider">{{ $slider->description }}</span>
                                             </div>
@@ -444,7 +444,7 @@
 
 
 @if(!empty($new_arrival_products) && !empty($feature_categories))
-    <div class="container my-5">
+    <div class="container my-5 d-none">
         <div class="row align-items-start">
 
             {{-- LEFT: New Product --}}
@@ -467,9 +467,9 @@
                         </a>
 
                         <div class="card-body">
-                            <div class="d-flex justify-content-between align-items-center">
+                            <div class="d-flex flex-column flex-sm-row justify-content-between align-items-start align-items-sm-center gap-3">
                                 <h6 class="fw-semibold mb-0">{{ $product->name }}</h6>
-                                <a href="#" class="btn px-4 py-2 fw-semibold" style="background-color:#fa4c06; color:white;">
+                                <a href="{{ route('web.products.details', $product->slug) }}" class="btn px-4 py-2 fw-semibold w-100 text-center" style="background-color:#fa4c06; color:white; white-space: nowrap; max-width: 150px;">
                                     SHOP NOW
                                 </a>
                             </div>
@@ -505,6 +505,13 @@
                                     @endif
 
                                     <div class="card-body text-center">
+                                        {{-- Product Name --}}
+                                        <h6 class="fw-semibold mb-2 text-truncate" title="{{ $product->name }}">
+                                            <a href="{{ route('web.products.details', $product->slug) }}" class="text-dark text-decoration-none">
+                                                {{ $product->name }}
+                                            </a>
+                                        </h6>
+
                                         {{-- Price Section --}}
                                         <div>
                                             @if($product->discount_value > 0)
@@ -833,8 +840,8 @@
     </section>
     @endif
 
-{{-- ══════════════════════════════════════════════════�?     WHY CHOOSE US �?Feature Highlights
-══════════════════════════════════════════════════�?--}}
+{{-- â•�â•�â•�â•�â•�â•�â•�â•�â•�â•�â•�â•�â•�â•�â•�â•�â•�â•�â•�â•�â•�â•�â•�â•�â•�â•�â•�â•�â•�â•�â•�â•�â•�â•�â•�â•�â•�â•�â•�â•�â•�â•�â•�â•�â•�â•�â•�â•�â•�â•�â•?     WHY CHOOSE US â€?Feature Highlights
+â•�â•�â•�â•�â•�â•�â•�â•�â•�â•�â•�â•�â•�â•�â•�â•�â•�â•�â•�â•�â•�â•�â•�â•�â•�â•�â•�â•�â•�â•�â•�â•�â•�â•�â•�â•�â•�â•�â•�â•�â•�â•�â•�â•�â•�â•�â•�â•�â•�â•�â•?--}}
 <section class="py-5" style="background: linear-gradient(135deg, #0a0a0f 0%, #1a0a00 50%, #0a0a0f 100%); position: relative; overflow: hidden;">
     <!-- Decorative background circles -->
     <div style="position:absolute;top:-80px;left:-80px;width:300px;height:300px;background:radial-gradient(circle,rgba(250,76,6,0.1),transparent);border-radius:50%;pointer-events:none;"></div>
@@ -879,7 +886,7 @@
                         <i class="fas fa-shield-alt text-white" style="font-size:1.6rem;"></i>
                     </div>
                     <h5 class="text-white fw-700" style="font-weight:700;margin-bottom:10px;">Secure Payments</h5>
-                    <p style="color:rgba(255,255,255,0.5);font-size:0.87rem;line-height:1.7;margin:0;">bKash, Nagad, Rocket, card payments + Cash on Delivery �?all secured.</p>
+                    <p style="color:rgba(255,255,255,0.5);font-size:0.87rem;line-height:1.7;margin:0;">bKash, Nagad, Rocket, card payments + Cash on Delivery â€?all secured.</p>
                 </div>
             </div>
 
@@ -905,8 +912,8 @@
     </style>
 </section>
 
-{{-- ══════════════════════════════════════════════════�?     STATS COUNTER
-══════════════════════════════════════════════════�?--}}
+{{-- â•�â•�â•�â•�â•�â•�â•�â•�â•�â•�â•�â•�â•�â•�â•�â•�â•�â•�â•�â•�â•�â•�â•�â•�â•�â•�â•�â•�â•�â•�â•�â•�â•�â•�â•�â•�â•�â•�â•�â•�â•�â•�â•�â•�â•�â•�â•�â•�â•�â•�â•?     STATS COUNTER
+â•�â•�â•�â•�â•�â•�â•�â•�â•�â•�â•�â•�â•�â•�â•�â•�â•�â•�â•�â•�â•�â•�â•�â•�â•�â•�â•�â•�â•�â•�â•�â•�â•�â•�â•�â•�â•�â•�â•�â•�â•�â•�â•�â•�â•�â•�â•�â•�â•�â•�â•?--}}
 <section class="py-5 bg-white">
     <div class="container">
         <div class="row g-4 text-center">
@@ -942,8 +949,8 @@
     </div>
 </section>
 
-{{-- ══════════════════════════════════════════════════�?     TESTIMONIALS
-══════════════════════════════════════════════════�?--}}
+{{-- â•�â•�â•�â•�â•�â•�â•�â•�â•�â•�â•�â•�â•�â•�â•�â•�â•�â•�â•�â•�â•�â•�â•�â•�â•�â•�â•�â•�â•�â•�â•�â•�â•�â•�â•�â•�â•�â•�â•�â•�â•�â•�â•�â•�â•�â•�â•�â•�â•�â•�â•?     TESTIMONIALS
+â•�â•�â•�â•�â•�â•�â•�â•�â•�â•�â•�â•�â•�â•�â•�â•�â•�â•�â•�â•�â•�â•�â•�â•�â•�â•�â•�â•�â•�â•�â•�â•�â•�â•�â•�â•�â•�â•�â•�â•�â•�â•�â•�â•�â•�â•�â•�â•�â•�â•�â•?--}}
 <section class="py-5" style="background:#f8f7f4;">
     <div class="container">
         <div class="text-center mb-5">
@@ -1041,7 +1048,7 @@
 
 @push('_js')
 <script>
-// ── Animated Counter ────────────────────────────────────────────
+// â”€â”€ Animated Counter â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€
 (function() {
     const counters = document.querySelectorAll('.stat-number');
     if (!counters.length) return;

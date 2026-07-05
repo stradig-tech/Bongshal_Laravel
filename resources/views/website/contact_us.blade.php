@@ -247,7 +247,7 @@
                             <div class="row g-3">
                                 <div class="col-md-6">
                                     <label class="form-label">Your Name *</label>
-                                    <input type="text" class="form-control" name="name" value="{{ old('name') }}" placeholder="Arif Hossain" required>
+                                    <input type="text" class="form-control" name="name" value="{{ old('name') }}" placeholder="John Doe" required>
                                     @error('name') <small class="text-danger">{{ $message }}</small> @enderror
                                 </div>
 

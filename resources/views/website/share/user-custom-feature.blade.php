@@ -1,5 +1,5 @@
 
-  <div class="container">
+  <div class="container d-none">
     <nav id="navigation" class="navigation navigation-landscape">
       <div class="nav-header d-flex align-items-center justify-content-between" style="width: 100%;">
         

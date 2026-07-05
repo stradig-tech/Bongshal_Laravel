@@ -66,7 +66,7 @@
             </div>
 
             <!-- Contact Column -->
-            <div class="col-lg-3 col-md-4 col-12 mt-4 mt-md-0">
+            <div class="col-lg-3 col-md-4 col-12">
                 <h4 class="footer-heading">Get in Touch</h4>
                 <ul class="footer-contact list-unstyled">
                     <li>
@@ -79,7 +79,7 @@
                     </li>
                     <li>
                         <i class="fas fa-envelope"></i>
-                        <span>support@bongshal.bd</span>
+                        <span>{{ getSetting()->email ?? 'support@bongshal.bd' }}</span>
                     </li>
                 </ul>
             </div>
@@ -92,7 +92,7 @@
         <div class="container">
             <div class="row align-items-center gy-3">
                 <div class="col-md-6 text-center text-md-start">
-                    <p class="copyright-text">&copy; {{ date('Y') }} Bongshal. All Rights Reserved. Built with <i class="fas fa-heart text-danger"></i> for Riders.</p>
+                    <p class="copyright-text">&copy; {{ date('Y') }} Bongshal. All Rights Reserved. Built with <i class="fas fa-heart text-danger"></i> for Riders. | Developed by <a href="https://stradigtech.com/" target="_blank" style="color: blue; font-weight: bold; text-decoration: none;">StradigTech</a></p>
                 </div>
                 <div class="col-md-6">
                     <div class="payment-icons">

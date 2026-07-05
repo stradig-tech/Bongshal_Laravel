@@ -440,3 +440,282 @@ body { padding-top: 0 !important; }
 .user-sidebar-nav a.logout-link:hover {
     background: rgba(231,76,60,0.05) !important;
 }
+
+
+/* ==========================================================================
+   COMPREHENSIVE MOBILE RESPONSIVE FIXES
+   ========================================================================== */
+
+/* ---- General ---- */
+@media (max-width: 767px) {
+    /* Prevent horizontal scrolling */
+    body { overflow-x: hidden; }
+
+    /* Section titles */
+    .section-title {
+        font-size: 1.6rem !important;
+        letter-spacing: -0.5px !important;
+    }
+
+    /* Headings inside dark sections */
+    h2[style*="font-size:2.2rem"],
+    h2[style*="font-size: 2.2rem"] {
+        font-size: 1.5rem !important;
+    }
+
+    h2[style*="font-size:2rem"],
+    h2[style*="font-size: 2rem"] {
+        font-size: 1.4rem !important;
+    }
+}
+
+/* ---- Header ---- */
+@media (max-width: 575px) {
+    .site-header .container { padding-left: 12px; padding-right: 12px; }
+    .brand-logo img { height: 60px !important; }
+    .search-wrapper { padding: 4px 10px; }
+    .search-wrapper .search-input { font-size: 0.85rem; padding: 6px 6px; }
+    .header-icons-wrap { gap: 10px !important; }
+}
+
+/* ---- Hero Slider ---- */
+@media (max-width: 767px) {
+    .home-slider .item {
+        min-height: 260px !important;
+        background-position: center right !important;
+    }
+    .home-slider .display-3 {
+        font-size: 1.4rem !important;
+        margin-bottom: 0.5rem !important;
+    }
+    .home-slider .lead {
+        font-size: 0.9rem !important;
+        margin-bottom: 0.75rem !important;
+    }
+    .home-slider .btn-premium {
+        padding: 0.5rem 1.5rem !important;
+        font-size: 0.85rem !important;
+    }
+    .home-slider-container { padding-top: 1rem !important; padding-bottom: 1rem !important; }
+    /* Darken overlay so text is readable over background image on mobile */
+    .home-slider .overlay {
+        background: linear-gradient(90deg, rgba(0,0,0,0.85) 0%, rgba(0,0,0,0.6) 65%, rgba(0,0,0,0.2) 100%) !important;
+    }
+}
+
+/* ---- Product Cards (Premium) ---- */
+@media (max-width: 767px) {
+    /* Shrink fixed-height image area on 2-col mobile grid */
+    .product-image-wrap {
+        height: 160px !important;
+    }
+
+    .product-info-premium {
+        padding: 8px !important;
+    }
+
+    .product-name-premium {
+        font-size: 0.78rem !important;
+    }
+
+    .price-premium {
+        font-size: 0.95rem !important;
+    }
+
+    .old-price-premium {
+        font-size: 0.75rem !important;
+    }
+
+    .btn-add-cart-premium {
+        font-size: 0.75rem !important;
+        padding: 0.4rem 0.6rem !important;
+        margin-top: 6px !important;
+    }
+
+    /* Always show action buttons on mobile (can't hover) */
+    .premium-actions {
+        opacity: 1 !important;
+        transform: translateX(0) !important;
+    }
+
+    .action-btn {
+        width: 30px !important;
+        height: 30px !important;
+        font-size: 0.75rem !important;
+    }
+
+    .premium-badge {
+        font-size: 0.6rem !important;
+        padding: 3px 7px !important;
+    }
+}
+
+/* ---- Category Cards ---- */
+@media (max-width: 575px) {
+    .category-icon-wrap img {
+        width: 55px !important;
+        height: 55px !important;
+    }
+    .glass-card.p-4 {
+        padding: 12px !important;
+    }
+}
+
+/* ---- Staff Pick / Visual Cards ---- */
+@media (max-width: 767px) {
+    /* The staff pick image cards */
+    .card-img-top[style*="height: 300px"],
+    img[style*="height: 300px"] {
+        height: 180px !important;
+        object-fit: cover !important;
+    }
+}
+
+/* ---- Hot Deals / Category Carousel sections ---- */
+@media (max-width: 575px) {
+    /* Force 2 columns on very small screens for product grid rows */
+    .col-6 { width: 50% !important; }
+
+    /* Carousel inner product items */
+    .carousel-item .row [class*="col-md-3"],
+    .carousel-item .row [class*="col-lg-3"] {
+        width: 50% !important;
+        flex: 0 0 50% !important;
+        max-width: 50% !important;
+    }
+}
+
+/* ---- Why Choose Us Section ---- */
+@media (max-width: 767px) {
+    /* Feature cards */
+    .feature-card-why {
+        padding: 20px 16px !important;
+        margin-bottom: 4px;
+    }
+    .feature-card-why h5 {
+        font-size: 1rem !important;
+    }
+    .feature-card-why p {
+        font-size: 0.82rem !important;
+    }
+    /* Section heading */
+    section[style*="0a0a0f"] h2 {
+        font-size: 1.4rem !important;
+    }
+}
+
+/* ---- Stats Section ---- */
+@media (max-width: 575px) {
+    .stat-number { font-size: 2rem !important; }
+}
+
+/* ---- Testimonials ---- */
+@media (max-width: 767px) {
+    .testi-card {
+        padding: 20px !important;
+    }
+}
+
+/* ---- Newsletter Band ---- */
+@media (max-width: 575px) {
+    .newsletter-band h2 {
+        font-size: 1.35rem !important;
+    }
+    .newsletter-band .form-wrap {
+        flex-direction: column;
+        border-radius: 16px !important;
+        padding: 10px !important;
+        gap: 8px;
+    }
+    .newsletter-band input {
+        padding: 10px 14px !important;
+    }
+    .newsletter-band button {
+        border-radius: 12px !important;
+        padding: 10px 20px !important;
+        width: 100%;
+    }
+}
+
+/* ---- Footer ---- */
+@media (max-width: 767px) {
+    .site-footer { padding-top: 40px; }
+    .site-footer .footer-logo { height: 55px !important; }
+    .site-footer-bottom { padding: 20px 0; }
+    .site-footer-bottom .copyright-text { font-size: 0.78rem; text-align: center; }
+    .site-footer-bottom .payment-icons { justify-content: center !important; margin-top: 12px; }
+}
+
+/* ---- Mobile Bottom Nav ---- */
+/* Ensure page content does not hide behind the fixed bottom nav */
+@media (max-width: 991px) {
+    .site-footer {
+        padding-bottom: 80px !important; /* extra space for mobile nav */
+    }
+}
+
+/* ---- Product Details Page ---- */
+@media (max-width: 767px) {
+    /* Related products section */
+    .related-products .product-card-v2 .pc-img-wrap {
+        height: 140px !important;
+    }
+    .related-products h3.sec-title {
+        font-size: 1.3rem !important;
+    }
+}
+
+/* ---- Category Products Page ---- */
+@media (max-width: 575px) {
+    .category-hero {
+        padding: 30px 0 !important;
+    }
+    .category-hero h1 {
+        font-size: 1.5rem !important;
+    }
+}
+
+/* ---- Carousel Controls Visibility ---- */
+@media (max-width: 767px) {
+    .carousel-control-prev,
+    .carousel-control-next {
+        width: 35px;
+        height: 35px;
+        top: 50%;
+        transform: translateY(-50%);
+        background: rgba(0,0,0,0.4);
+        border-radius: 50%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        opacity: 1;
+    }
+    .carousel-control-prev { left: 2px; }
+    .carousel-control-next { right: 2px; }
+    .carousel-control-prev-icon,
+    .carousel-control-next-icon {
+        width: 16px;
+        height: 16px;
+    }
+}
+
+/* ---- General spacing fixes on mobile ---- */
+@media (max-width: 767px) {
+    section.py-5 { padding-top: 2rem !important; padding-bottom: 2rem !important; }
+    .mb-5 { margin-bottom: 1.5rem !important; }
+    .mt-5 { margin-top: 1.5rem !important; }
+    .g-4 { --bs-gutter-x: 0.75rem; --bs-gutter-y: 0.75rem; }
+}
+
+/* ---- Slick Slider Controls (Orange Theme) ---- */
+.slick-prev:before, .slick-next:before {
+    color: #fa4c06 !important;
+}
+.slick-dots li button:before {
+    color: #666 !important;
+    opacity: 0.5 !important;
+}
+.slick-dots li.slick-active button:before {
+    color: #fa4c06 !important;
+    opacity: 1 !important;
+}

@@ -60,8 +60,10 @@ class ProductService
     public function getProductsByCategory(string $slug)
     {
         $category = Category::where('slug', $slug)->first();
+        if (!$category) {
+            return [];
+        }
         $products = [];
-        if ($category) {
             $products = Product::select('products.id', 'products.slug', 'products.name', 'products.description', 'products.image', 'products.stock', 'products.price', 'products.discount_type', 'products.discount_value', 'products.point', 'products.size', 'products.color', 'categories.name as category_name')
                 ->join('categories', 'products.category_id', '=', 'categories.id')
                 ->where([
@@ -70,7 +72,6 @@ class ProductService
                 ])
                 ->orderBy('products.created_at', 'DESC')
                 ->paginate(12);
-        }
 
         return $products;
     }

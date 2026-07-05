@@ -328,7 +328,7 @@
                                    class="form-control @error('name') is-invalid @enderror"
                                    name="name"
                                    value="{{ old('name') }}"
-                                   placeholder="Arif Hossain"
+                                   placeholder="John Doe"
                                    required
                                    autocomplete="name"
                                    autofocus>

@@ -23,16 +23,16 @@ class HomeService
 
     public function featureCategoryWithProducts()
     {
-        return Category::with('products')->has('products')
+        return Category::with(['products' => function($q) {
+                $q->where('status', 'Active');
+            }])->has('products')
             ->where('status', 'Active')
             ->where('feature', 'Yes')
             ->orderBy('created_at', 'DESC')
             ->take(10)
             ->get()
             ->map(function ($query) {
-                $query->setRelation('products', $query->products->where('status', 'Active')
-                    ->where('feature', 'Yes')
-                    ->take(12));
+                $query->setRelation('products', $query->products->take(12));
                 return $query;
             });
     }
@@ -54,9 +54,11 @@ class HomeService
     public function getProductsByCategory(string $slug)
     {
         $category = Category::where('slug', $slug)->first();
+        if (!$category) {
+            return [];
+        }
         $products = [];
-        if ($category) {
-            $products = Product::select('products.slug', 'products.name', 'products.description', 'products.image', 'products.price', 'products.discount_type', 'products.discount_value', 'products.point', 'products.stock', 'products.size', 'products.color', 'categories.name as category_name')
+            $products = Product::select('products.id', 'products.slug', 'products.name', 'products.description', 'products.image', 'products.price', 'products.discount_type', 'products.discount_value', 'products.point', 'products.stock', 'products.size', 'products.color', 'categories.name as category_name')
                 ->join('categories', 'products.category_id', '=', 'categories.id')
                 ->where([
                     'categories.id' => $category->id,
@@ -64,7 +66,7 @@ class HomeService
                 ])
                 ->orderBy('products.sort', 'ASC')
                 ->paginate(12);
-        }
+
 
         $data = [
             'category' => $category,
@@ -78,6 +80,7 @@ class HomeService
     public function newArrivalProducts()
     {
         return Product::select(
+                'products.id',
                 'products.slug',
                 'products.name',
                 'products.description',

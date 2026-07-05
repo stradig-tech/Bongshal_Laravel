@@ -111,6 +111,7 @@
             transform: translateY(-50%);
             color: rgba(255,255,255,0.3);
             font-size: 0.9rem;
+            z-index: 2;
         }
         .field-group input {
             width: 100%;
@@ -123,6 +124,17 @@
             font-family: 'Outfit', sans-serif;
             transition: all 0.3s;
             outline: none;
+            position: relative;
+            z-index: 1;
+        }
+        /* Fix for browser autofill hiding text/icons */
+        .field-group input:-webkit-autofill,
+        .field-group input:-webkit-autofill:hover, 
+        .field-group input:-webkit-autofill:focus, 
+        .field-group input:-webkit-autofill:active {
+            -webkit-box-shadow: 0 0 0 30px #1a1a24 inset !important;
+            -webkit-text-fill-color: white !important;
+            transition: background-color 5000s ease-in-out 0s;
         }
         .field-group input::placeholder {
             color: rgba(255,255,255,0.25);
